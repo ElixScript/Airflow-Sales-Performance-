@@ -1,0 +1,186 @@
+[2026-03-28T05:39:06.370+0000] {processor.py:161} INFO - Started process (PID=176) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:39:06.372+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:39:06.374+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:06.374+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:39:06.418+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:39:06.440+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:06.440+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:39:06.456+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:06.456+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:39:06.497+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.133 seconds
+[2026-03-28T05:39:37.226+0000] {processor.py:161} INFO - Started process (PID=221) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:39:37.227+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:39:37.230+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:37.230+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:39:37.269+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:39:37.375+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:37.375+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:39:37.388+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:37.388+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:39:37.415+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.195 seconds
+[2026-03-28T05:40:07.708+0000] {processor.py:161} INFO - Started process (PID=266) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:40:07.709+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:40:07.712+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:07.712+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:40:07.749+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:40:07.787+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:07.786+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:40:07.804+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:07.803+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:40:07.830+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.129 seconds
+[2026-03-28T05:40:38.073+0000] {processor.py:161} INFO - Started process (PID=311) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:40:38.074+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:40:38.078+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:38.077+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:40:38.113+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:40:38.152+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:38.152+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:40:38.171+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:38.170+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:40:38.207+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.140 seconds
+[2026-03-28T05:41:08.438+0000] {processor.py:161} INFO - Started process (PID=356) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:41:08.440+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:41:08.444+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:08.443+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:41:08.481+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:41:08.517+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:08.516+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:41:08.531+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:08.531+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:41:08.560+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.129 seconds
+[2026-03-28T05:41:39.226+0000] {processor.py:161} INFO - Started process (PID=401) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:41:39.227+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:41:39.230+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:39.229+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:41:39.277+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:41:39.320+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:39.319+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:41:39.336+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:39.336+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:41:39.382+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.171 seconds
+[2026-03-28T05:42:09.656+0000] {processor.py:161} INFO - Started process (PID=446) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:42:09.658+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:42:09.661+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:09.660+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:42:09.694+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:42:09.719+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:09.719+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:42:09.736+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:09.736+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:42:09.766+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.119 seconds
+[2026-03-28T05:42:40.172+0000] {processor.py:161} INFO - Started process (PID=491) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:42:40.176+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:42:40.184+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:40.181+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:42:40.277+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:42:40.522+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:40.521+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:42:40.547+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:40.547+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:42:40.588+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.428 seconds
+[2026-03-28T05:43:11.426+0000] {processor.py:161} INFO - Started process (PID=536) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:43:11.429+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:43:11.435+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:11.435+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:43:11.498+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:43:11.571+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:11.570+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:43:11.591+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:11.590+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:43:11.622+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.222 seconds
+[2026-03-28T05:43:42.255+0000] {processor.py:161} INFO - Started process (PID=581) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:43:42.257+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:43:42.260+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:42.260+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:43:42.302+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:43:42.357+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:42.357+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:43:42.389+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:42.389+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:43:42.433+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.186 seconds
+[2026-03-28T05:44:13.120+0000] {processor.py:161} INFO - Started process (PID=626) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:44:13.123+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:44:13.127+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:44:13.127+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:44:13.196+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:44:13.264+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:44:13.264+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:44:13.293+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:44:13.293+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:44:13.325+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.215 seconds
+[2026-03-28T05:45:25.142+0000] {processor.py:161} INFO - Started process (PID=178) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:45:25.144+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:45:25.148+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:25.148+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:45:25.169+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:45:25.395+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:25.393+0000] {override.py:1858} INFO - Created Permission View: can delete on DAG:3b-email-send-report
+[2026-03-28T05:45:25.418+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:25.417+0000] {override.py:1858} INFO - Created Permission View: can read on DAG:3b-email-send-report
+[2026-03-28T05:45:25.430+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:25.430+0000] {override.py:1858} INFO - Created Permission View: can edit on DAG:3b-email-send-report
+[2026-03-28T05:45:25.431+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:25.431+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:45:25.461+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:25.461+0000] {dag.py:3111} INFO - Creating ORM DAG for 3b-email-send-report
+[2026-03-28T05:45:25.463+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:25.462+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:45:25.512+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.381 seconds
+[2026-03-28T05:45:55.745+0000] {processor.py:161} INFO - Started process (PID=221) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:45:55.747+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:45:55.750+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:55.749+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:45:55.765+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:45:55.824+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:55.824+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:45:55.852+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:55.852+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:45:55.884+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.149 seconds
+[2026-03-28T05:46:26.192+0000] {processor.py:161} INFO - Started process (PID=266) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:46:26.194+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:46:26.197+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:26.196+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:46:26.215+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:46:26.266+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:26.266+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:46:26.290+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:26.290+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:46:26.327+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.145 seconds
+[2026-03-28T05:46:57.276+0000] {processor.py:161} INFO - Started process (PID=311) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:46:57.278+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:46:57.283+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:57.282+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:46:57.312+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:46:57.417+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:57.416+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:46:57.445+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:57.445+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:46:57.485+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.223 seconds
+[2026-03-28T05:47:28.216+0000] {processor.py:161} INFO - Started process (PID=356) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:47:28.218+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:47:28.221+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:47:28.220+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:47:28.244+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:47:28.304+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:47:28.304+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:47:28.328+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:47:28.328+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:47:28.364+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.161 seconds
+[2026-03-28T05:47:58.926+0000] {processor.py:161} INFO - Started process (PID=401) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:47:58.927+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:47:58.929+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:47:58.928+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:47:58.942+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:47:58.992+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:47:58.992+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:47:59.013+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:47:59.013+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:47:59.046+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.130 seconds
+[2026-03-28T05:48:29.366+0000] {processor.py:161} INFO - Started process (PID=446) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:48:29.368+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T05:48:29.371+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:48:29.370+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:48:29.385+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T05:48:29.457+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:48:29.456+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:48:29.484+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:48:29.484+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T05:48:29.521+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.162 seconds
+[2026-03-28T06:09:58.130+0000] {processor.py:161} INFO - Started process (PID=178) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:09:58.132+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T06:09:58.135+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:09:58.134+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:09:58.154+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:09:58.192+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:09:58.191+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:09:58.230+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:09:58.230+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T06:09:58.278+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.159 seconds
+[2026-03-28T06:10:28.974+0000] {processor.py:161} INFO - Started process (PID=221) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:10:28.975+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T06:10:28.977+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:10:28.976+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:10:28.989+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:10:29.204+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:10:29.203+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:10:29.219+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:10:29.219+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T06:10:29.256+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.289 seconds
+[2026-03-28T06:11:00.157+0000] {processor.py:161} INFO - Started process (PID=265) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:11:00.158+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T06:11:00.161+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:00.160+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:11:00.174+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:11:00.222+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:00.221+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:11:00.240+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:00.239+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T06:11:00.267+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.116 seconds
+[2026-03-28T06:11:30.765+0000] {processor.py:161} INFO - Started process (PID=311) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:11:30.767+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T06:11:30.769+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:30.769+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:11:30.785+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:11:30.840+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:30.839+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:11:30.866+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:30.866+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T06:11:30.897+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.142 seconds
+[2026-03-28T06:12:01.270+0000] {processor.py:161} INFO - Started process (PID=356) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:12:01.272+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T06:12:01.283+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:01.281+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:12:01.312+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:12:01.393+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:01.391+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:12:01.418+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:01.417+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T06:12:01.450+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.202 seconds
+[2026-03-28T06:12:31.537+0000] {processor.py:161} INFO - Started process (PID=401) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:12:31.540+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T06:12:31.542+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:31.542+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:12:31.554+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:12:31.596+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:31.596+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:12:31.612+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:31.612+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T06:12:31.642+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.113 seconds
+[2026-03-28T06:13:01.967+0000] {processor.py:161} INFO - Started process (PID=446) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:13:01.968+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T06:13:01.970+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:01.970+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:13:01.980+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:13:02.022+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:02.022+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:13:02.038+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:02.038+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T06:13:02.064+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.105 seconds
+[2026-03-28T06:13:32.737+0000] {processor.py:161} INFO - Started process (PID=491) to work on /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:13:32.739+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3b-email-send-report.py for tasks to queue
+[2026-03-28T06:13:32.741+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:32.741+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:13:32.756+0000] {processor.py:840} INFO - DAG(s) '3b-email-send-report' retrieved from /opt/airflow/dags/repo/3b-email-send-report.py
+[2026-03-28T06:13:32.809+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:32.809+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:13:32.830+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:32.829+0000] {dag.py:3947} INFO - Setting next_dagrun for 3b-email-send-report to None, run_after=None
+[2026-03-28T06:13:32.865+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3b-email-send-report.py took 0.135 seconds

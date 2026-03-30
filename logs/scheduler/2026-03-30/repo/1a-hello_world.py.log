@@ -1,0 +1,819 @@
+[2026-03-30T06:47:43.203+0000] {processor.py:161} INFO - Started process (PID=206) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:47:43.203+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:47:43.205+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:47:43.205+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:47:43.229+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:47:43.259+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:47:43.259+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:47:43.312+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:47:43.312+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:47:43.341+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.143 seconds
+[2026-03-30T06:48:13.805+0000] {processor.py:161} INFO - Started process (PID=251) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:48:13.806+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:48:13.808+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:48:13.808+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:48:13.821+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:48:13.840+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:48:13.840+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:48:13.868+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:48:13.868+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:48:13.888+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.089 seconds
+[2026-03-30T06:48:44.738+0000] {processor.py:161} INFO - Started process (PID=296) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:48:44.739+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:48:44.741+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:48:44.740+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:48:44.757+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:48:44.928+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:48:44.927+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:48:44.951+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:48:44.951+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:48:44.973+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.243 seconds
+[2026-03-30T06:49:15.563+0000] {processor.py:161} INFO - Started process (PID=340) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:49:15.565+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:49:15.566+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:49:15.566+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:49:15.578+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:49:15.615+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:49:15.615+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:49:15.642+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:49:15.642+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:49:15.668+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.113 seconds
+[2026-03-30T06:49:46.270+0000] {processor.py:161} INFO - Started process (PID=385) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:49:46.272+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:49:46.273+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:49:46.273+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:49:46.290+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:49:46.325+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:49:46.325+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:49:46.351+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:49:46.350+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:49:46.372+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.107 seconds
+[2026-03-30T06:50:16.782+0000] {processor.py:161} INFO - Started process (PID=431) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:50:16.783+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:50:16.786+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:50:16.785+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:50:16.797+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:50:16.831+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:50:16.831+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:50:16.862+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:50:16.861+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:50:16.888+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.112 seconds
+[2026-03-30T06:50:47.298+0000] {processor.py:161} INFO - Started process (PID=475) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:50:47.299+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:50:47.300+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:50:47.300+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:50:47.310+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:50:47.342+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:50:47.341+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:50:47.365+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:50:47.364+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:50:47.388+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.095 seconds
+[2026-03-30T06:51:18.136+0000] {processor.py:161} INFO - Started process (PID=522) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:51:18.137+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:51:18.140+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:51:18.139+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:51:18.152+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:51:18.191+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:51:18.190+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:51:18.218+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:51:18.218+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:51:18.241+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.112 seconds
+[2026-03-30T06:51:49.078+0000] {processor.py:161} INFO - Started process (PID=566) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:51:49.079+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:51:49.082+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:51:49.081+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:51:49.094+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:51:49.129+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:51:49.129+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:51:49.155+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:51:49.154+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:51:49.175+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.104 seconds
+[2026-03-30T06:52:19.246+0000] {processor.py:161} INFO - Started process (PID=611) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:52:19.247+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:52:19.249+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:52:19.249+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:52:19.262+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:52:19.304+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:52:19.304+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:52:19.335+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:52:19.335+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:52:19.363+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.124 seconds
+[2026-03-30T06:52:49.983+0000] {processor.py:161} INFO - Started process (PID=655) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:52:49.985+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:52:49.988+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:52:49.988+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:52:50.001+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:52:50.037+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:52:50.037+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:52:50.061+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:52:50.061+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:52:50.083+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.110 seconds
+[2026-03-30T06:53:20.125+0000] {processor.py:161} INFO - Started process (PID=701) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:53:20.126+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:53:20.128+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:53:20.127+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:53:20.140+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:53:20.175+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:53:20.175+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:53:20.202+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:53:20.201+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:53:20.226+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.107 seconds
+[2026-03-30T06:53:50.721+0000] {processor.py:161} INFO - Started process (PID=746) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:53:50.723+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:53:50.726+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:53:50.725+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:53:50.748+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:53:50.792+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:53:50.792+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:53:50.824+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:53:50.823+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:53:50.853+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.143 seconds
+[2026-03-30T06:54:21.835+0000] {processor.py:161} INFO - Started process (PID=793) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:54:21.836+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:54:21.839+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:54:21.838+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:54:21.850+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:54:21.892+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:54:21.892+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:54:21.921+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:54:21.921+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:54:21.955+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.127 seconds
+[2026-03-30T06:54:52.614+0000] {processor.py:161} INFO - Started process (PID=836) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:54:52.616+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:54:52.617+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:54:52.617+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:54:52.629+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:54:52.667+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:54:52.667+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:54:52.695+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:54:52.694+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:54:52.716+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.108 seconds
+[2026-03-30T06:55:23.052+0000] {processor.py:161} INFO - Started process (PID=881) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:55:23.054+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:55:23.055+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:55:23.055+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:55:23.066+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:55:23.103+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:55:23.102+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:55:23.130+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:55:23.130+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:55:23.153+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.107 seconds
+[2026-03-30T06:55:53.703+0000] {processor.py:161} INFO - Started process (PID=926) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:55:53.704+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:55:53.706+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:55:53.705+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:55:53.717+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:55:53.749+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:55:53.749+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:55:53.774+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:55:53.774+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:55:53.796+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.099 seconds
+[2026-03-30T06:56:24.686+0000] {processor.py:161} INFO - Started process (PID=971) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:56:24.689+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:56:24.692+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:56:24.692+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:56:24.712+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:56:24.755+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:56:24.755+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:56:24.784+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:56:24.784+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:56:24.812+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.133 seconds
+[2026-03-30T06:56:55.659+0000] {processor.py:161} INFO - Started process (PID=1016) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:56:55.661+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:56:55.663+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:56:55.662+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:56:55.676+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:56:55.717+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:56:55.716+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:56:55.746+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:56:55.746+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:56:55.771+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.121 seconds
+[2026-03-30T06:57:26.428+0000] {processor.py:161} INFO - Started process (PID=1063) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:57:26.429+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:57:26.431+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:57:26.431+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:57:26.442+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:57:26.475+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:57:26.475+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:57:26.501+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:57:26.500+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:57:26.525+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.103 seconds
+[2026-03-30T06:57:56.861+0000] {processor.py:161} INFO - Started process (PID=1106) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:57:56.862+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:57:56.864+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:57:56.864+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:57:56.876+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:57:56.914+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:57:56.913+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:57:56.940+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:57:56.940+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:57:56.965+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.112 seconds
+[2026-03-30T06:58:27.556+0000] {processor.py:161} INFO - Started process (PID=1153) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:58:27.556+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:58:27.558+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:58:27.558+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:58:27.571+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:58:27.605+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:58:27.605+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:58:27.631+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:58:27.631+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:58:27.652+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.103 seconds
+[2026-03-30T06:58:57.986+0000] {processor.py:161} INFO - Started process (PID=1198) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:58:57.988+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:58:57.989+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:58:57.989+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:58:58.002+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:58:58.038+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:58:58.038+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:58:58.068+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:58:58.068+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:58:58.089+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.109 seconds
+[2026-03-30T06:59:28.431+0000] {processor.py:161} INFO - Started process (PID=1243) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:59:28.432+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:59:28.433+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:59:28.433+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:59:28.444+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:59:28.476+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:59:28.475+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:59:28.499+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:59:28.499+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:59:28.519+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.094 seconds
+[2026-03-30T06:59:59.100+0000] {processor.py:161} INFO - Started process (PID=1288) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:59:59.101+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T06:59:59.104+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:59:59.104+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:59:59.116+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T06:59:59.152+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:59:59.151+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T06:59:59.175+0000] {logging_mixin.py:188} INFO - [2026-03-30T06:59:59.175+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T06:59:59.202+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.109 seconds
+[2026-03-30T07:00:29.810+0000] {processor.py:161} INFO - Started process (PID=1331) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:00:29.810+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T07:00:29.812+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:00:29.812+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:00:29.823+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:00:29.858+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:00:29.858+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T07:00:29.885+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:00:29.884+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T07:00:29.904+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.101 seconds
+[2026-03-30T07:01:00.529+0000] {processor.py:161} INFO - Started process (PID=1376) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:01:00.531+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T07:01:00.532+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:01:00.532+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:01:00.542+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:01:00.576+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:01:00.575+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T07:01:00.598+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:01:00.598+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T07:01:00.617+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.092 seconds
+[2026-03-30T07:01:31.228+0000] {processor.py:161} INFO - Started process (PID=1421) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:01:31.229+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T07:01:31.231+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:01:31.231+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:01:31.243+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:01:31.279+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:01:31.279+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T07:01:31.308+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:01:31.308+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T07:01:31.330+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.109 seconds
+[2026-03-30T07:02:02.247+0000] {processor.py:161} INFO - Started process (PID=1468) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:02:02.250+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T07:02:02.253+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:02:02.252+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:02:02.273+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:02:02.314+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:02:02.314+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T07:02:02.342+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:02:02.341+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T07:02:02.361+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.124 seconds
+[2026-03-30T07:02:32.711+0000] {processor.py:161} INFO - Started process (PID=1513) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:02:32.711+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T07:02:32.713+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:02:32.713+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:02:32.726+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:02:32.759+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:02:32.759+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T07:02:32.784+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:02:32.784+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T07:02:32.814+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.110 seconds
+[2026-03-30T07:03:03.347+0000] {processor.py:161} INFO - Started process (PID=1558) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:03:03.348+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T07:03:03.350+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:03:03.350+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:03:03.360+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:03:03.391+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:03:03.390+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T07:03:03.417+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:03:03.416+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T07:03:03.435+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.094 seconds
+[2026-03-30T07:03:34.350+0000] {processor.py:161} INFO - Started process (PID=1603) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:03:34.350+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T07:03:34.352+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:03:34.352+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:03:34.365+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:03:34.404+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:03:34.403+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T07:03:34.431+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:03:34.431+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T07:03:34.457+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.114 seconds
+[2026-03-30T07:04:05.069+0000] {processor.py:161} INFO - Started process (PID=1648) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:04:05.071+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T07:04:05.073+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:04:05.072+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:04:05.091+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T07:04:05.137+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:04:05.136+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T07:04:05.179+0000] {logging_mixin.py:188} INFO - [2026-03-30T07:04:05.179+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T07:04:05.221+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.161 seconds
+[2026-03-30T14:31:15.718+0000] {processor.py:161} INFO - Started process (PID=211) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:31:15.720+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:31:15.722+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:31:15.721+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:31:15.733+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:31:15.760+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:31:15.760+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:31:15.796+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:31:15.796+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:31:15.822+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.110 seconds
+[2026-03-30T14:31:46.335+0000] {processor.py:161} INFO - Started process (PID=261) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:31:46.336+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:31:46.339+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:31:46.338+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:31:46.354+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:31:46.378+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:31:46.377+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:31:46.417+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:31:46.417+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:31:46.446+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.119 seconds
+[2026-03-30T14:32:17.490+0000] {processor.py:161} INFO - Started process (PID=313) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:32:17.491+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:32:17.492+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:32:17.492+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:32:17.502+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:32:17.597+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:32:17.597+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:32:17.618+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:32:17.617+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:32:17.638+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.153 seconds
+[2026-03-30T14:32:47.835+0000] {processor.py:161} INFO - Started process (PID=365) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:32:47.837+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:32:47.838+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:32:47.838+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:32:47.850+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:32:47.901+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:32:47.900+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:32:47.932+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:32:47.932+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:32:47.954+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.127 seconds
+[2026-03-30T14:33:18.533+0000] {processor.py:161} INFO - Started process (PID=415) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:33:18.535+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:33:18.537+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:33:18.536+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:33:18.548+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:33:18.585+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:33:18.585+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:33:18.613+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:33:18.613+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:33:18.636+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.109 seconds
+[2026-03-30T14:33:49.338+0000] {processor.py:161} INFO - Started process (PID=465) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:33:49.340+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:33:49.342+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:33:49.341+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:33:49.355+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:33:49.394+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:33:49.394+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:33:49.422+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:33:49.421+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:33:49.443+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.114 seconds
+[2026-03-30T14:34:20.145+0000] {processor.py:161} INFO - Started process (PID=515) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:34:20.146+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:34:20.147+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:34:20.147+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:34:20.158+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:34:20.195+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:34:20.195+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:34:20.222+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:34:20.222+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:34:20.242+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.103 seconds
+[2026-03-30T14:34:50.956+0000] {processor.py:161} INFO - Started process (PID=565) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:34:50.959+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:34:50.961+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:34:50.960+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:34:50.972+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:34:51.010+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:34:51.009+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:34:51.035+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:34:51.035+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:34:51.055+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.105 seconds
+[2026-03-30T14:35:21.731+0000] {processor.py:161} INFO - Started process (PID=617) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:35:21.732+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:35:21.734+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:35:21.733+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:35:21.746+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:35:21.783+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:35:21.782+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:35:21.807+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:35:21.807+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:35:21.824+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.099 seconds
+[2026-03-30T14:35:52.610+0000] {processor.py:161} INFO - Started process (PID=667) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:35:52.611+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:35:52.613+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:35:52.612+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:35:52.623+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:35:52.673+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:35:52.673+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:35:52.702+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:35:52.702+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:35:52.722+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.118 seconds
+[2026-03-30T14:36:22.827+0000] {processor.py:161} INFO - Started process (PID=717) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:36:22.828+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:36:22.830+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:36:22.829+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:36:22.842+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:36:22.877+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:36:22.877+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:36:22.903+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:36:22.902+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:36:22.931+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.111 seconds
+[2026-03-30T14:36:53.457+0000] {processor.py:161} INFO - Started process (PID=767) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:36:53.458+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:36:53.460+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:36:53.459+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:36:53.471+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:36:53.510+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:36:53.509+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:36:53.536+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:36:53.535+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:36:53.556+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.106 seconds
+[2026-03-30T14:37:24.143+0000] {processor.py:161} INFO - Started process (PID=817) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:37:24.144+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:37:24.145+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:37:24.145+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:37:24.155+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:37:24.188+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:37:24.188+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:37:24.211+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:37:24.211+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:37:24.228+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.090 seconds
+[2026-03-30T14:37:55.294+0000] {processor.py:161} INFO - Started process (PID=883) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:37:55.295+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:37:55.297+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:37:55.297+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:37:55.308+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:37:55.347+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:37:55.347+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:37:55.377+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:37:55.376+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:37:55.405+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.118 seconds
+[2026-03-30T14:38:25.689+0000] {processor.py:161} INFO - Started process (PID=943) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:38:25.690+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:38:25.692+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:38:25.692+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:38:25.705+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:38:25.740+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:38:25.740+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:38:25.778+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:38:25.777+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:38:25.865+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.183 seconds
+[2026-03-30T14:38:56.474+0000] {processor.py:161} INFO - Started process (PID=991) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:38:56.475+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:38:56.477+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:38:56.477+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:38:56.487+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:38:56.519+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:38:56.519+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:38:56.545+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:38:56.545+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:38:56.566+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.099 seconds
+[2026-03-30T14:39:27.191+0000] {processor.py:161} INFO - Started process (PID=1042) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:39:27.192+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:39:27.194+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:39:27.193+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:39:27.204+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:39:27.238+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:39:27.238+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:39:27.261+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:39:27.261+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:39:27.282+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.098 seconds
+[2026-03-30T14:39:58.147+0000] {processor.py:161} INFO - Started process (PID=1091) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:39:58.148+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:39:58.152+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:39:58.151+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:39:58.167+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:39:58.208+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:39:58.208+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:39:58.238+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:39:58.237+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:39:58.264+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.125 seconds
+[2026-03-30T14:40:29.210+0000] {processor.py:161} INFO - Started process (PID=1149) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:40:29.211+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:40:29.213+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:40:29.212+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:40:29.225+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:40:29.261+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:40:29.260+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:40:29.289+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:40:29.289+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:40:29.311+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.107 seconds
+[2026-03-30T14:41:00.013+0000] {processor.py:161} INFO - Started process (PID=1200) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:41:00.014+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:41:00.016+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:41:00.015+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:41:00.027+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:41:00.061+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:41:00.060+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:41:00.091+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:41:00.091+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:41:00.114+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.107 seconds
+[2026-03-30T14:41:30.884+0000] {processor.py:161} INFO - Started process (PID=1249) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:41:30.885+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:41:30.887+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:41:30.887+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:41:30.900+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:41:30.938+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:41:30.938+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:41:30.963+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:41:30.963+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:41:30.985+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.109 seconds
+[2026-03-30T14:42:01.914+0000] {processor.py:161} INFO - Started process (PID=1299) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:42:01.915+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:42:01.918+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:42:01.917+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:42:01.931+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:42:01.970+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:42:01.970+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:42:01.996+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:42:01.995+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:42:02.020+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.114 seconds
+[2026-03-30T14:42:33.877+0000] {processor.py:161} INFO - Started process (PID=1349) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:42:33.878+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:42:33.880+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:42:33.879+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:42:33.892+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:42:33.933+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:42:33.932+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:42:33.966+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:42:33.965+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:42:33.994+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.124 seconds
+[2026-03-30T14:43:05.748+0000] {processor.py:161} INFO - Started process (PID=1399) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:43:05.750+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:43:05.751+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:43:05.751+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:43:05.766+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:43:05.806+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:43:05.806+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:43:05.835+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:43:05.835+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:43:05.856+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.114 seconds
+[2026-03-30T14:43:37.837+0000] {processor.py:161} INFO - Started process (PID=1449) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:43:37.838+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:43:37.840+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:43:37.839+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:43:37.853+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:43:37.895+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:43:37.895+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:43:37.930+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:43:37.929+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:43:37.953+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.124 seconds
+[2026-03-30T14:44:09.842+0000] {processor.py:161} INFO - Started process (PID=1499) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:44:09.843+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:44:09.846+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:44:09.845+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:44:09.856+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:44:09.890+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:44:09.890+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:44:09.923+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:44:09.922+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:44:09.947+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.111 seconds
+[2026-03-30T14:44:41.961+0000] {processor.py:161} INFO - Started process (PID=1549) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:44:41.962+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:44:41.963+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:44:41.963+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:44:41.973+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:44:42.018+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:44:42.017+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:44:42.047+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:44:42.047+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:44:42.072+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.117 seconds
+[2026-03-30T14:45:14.945+0000] {processor.py:161} INFO - Started process (PID=1599) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:45:14.947+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:45:14.949+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:45:14.949+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:45:14.960+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:45:14.999+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:45:14.999+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:45:15.029+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:45:15.029+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:45:15.059+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.122 seconds
+[2026-03-30T14:45:47.058+0000] {processor.py:161} INFO - Started process (PID=1649) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:45:47.059+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:45:47.061+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:45:47.060+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:45:47.072+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:45:47.106+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:45:47.106+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:45:47.132+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:45:47.132+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:45:47.157+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.105 seconds
+[2026-03-30T14:46:19.223+0000] {processor.py:161} INFO - Started process (PID=1700) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:46:19.224+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:46:19.226+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:46:19.225+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:46:19.236+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:46:19.267+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:46:19.267+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:46:19.290+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:46:19.290+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:46:19.309+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.092 seconds
+[2026-03-30T14:46:51.205+0000] {processor.py:161} INFO - Started process (PID=1749) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:46:51.205+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:46:51.207+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:46:51.207+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:46:51.217+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:46:51.250+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:46:51.250+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:46:51.276+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:46:51.275+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:46:51.300+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.101 seconds
+[2026-03-30T14:47:23.245+0000] {processor.py:161} INFO - Started process (PID=1804) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:47:23.246+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:47:23.249+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:47:23.248+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:47:23.261+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:47:23.305+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:47:23.305+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:47:23.337+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:47:23.336+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:47:23.358+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.124 seconds
+[2026-03-30T14:47:55.370+0000] {processor.py:161} INFO - Started process (PID=1864) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:47:55.370+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:47:55.372+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:47:55.372+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:47:55.383+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:47:55.417+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:47:55.417+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:47:55.443+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:47:55.442+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:47:55.495+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.131 seconds
+[2026-03-30T14:48:27.595+0000] {processor.py:161} INFO - Started process (PID=1914) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:48:27.597+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:48:27.598+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:48:27.598+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:48:27.611+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:48:27.654+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:48:27.654+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:48:27.679+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:48:27.678+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:48:27.698+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.108 seconds
+[2026-03-30T14:48:59.772+0000] {processor.py:161} INFO - Started process (PID=1962) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:48:59.773+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:48:59.776+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:48:59.775+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:48:59.796+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:48:59.847+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:48:59.846+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:48:59.879+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:48:59.879+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:48:59.902+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.144 seconds
+[2026-03-30T14:49:31.798+0000] {processor.py:161} INFO - Started process (PID=2012) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:49:31.799+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:49:31.801+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:49:31.801+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:49:31.814+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:49:31.849+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:49:31.849+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:49:31.878+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:49:31.878+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:49:31.905+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.115 seconds
+[2026-03-30T14:50:03.861+0000] {processor.py:161} INFO - Started process (PID=2064) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:50:03.862+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:50:03.864+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:50:03.863+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:50:03.876+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:50:03.912+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:50:03.912+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:50:03.944+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:50:03.944+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:50:03.967+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.112 seconds
+[2026-03-30T14:50:35.886+0000] {processor.py:161} INFO - Started process (PID=2112) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:50:35.887+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:50:35.890+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:50:35.889+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:50:35.904+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:50:35.937+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:50:35.937+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:50:35.967+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:50:35.967+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:50:35.997+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.119 seconds
+[2026-03-30T14:51:08.181+0000] {processor.py:161} INFO - Started process (PID=2164) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:51:08.182+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:51:08.183+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:51:08.183+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:51:08.193+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:51:08.236+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:51:08.236+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:51:08.289+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:51:08.289+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:51:08.335+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.162 seconds
+[2026-03-30T14:51:41.176+0000] {processor.py:161} INFO - Started process (PID=2214) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:51:41.177+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:51:41.179+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:51:41.179+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:51:41.189+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:51:41.218+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:51:41.218+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:51:41.240+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:51:41.240+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:51:41.256+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.085 seconds
+[2026-03-30T14:52:13.085+0000] {processor.py:161} INFO - Started process (PID=2262) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:52:13.086+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:52:13.090+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:52:13.089+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:52:13.102+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:52:13.138+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:52:13.138+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:52:13.165+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:52:13.165+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:52:13.185+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.106 seconds
+[2026-03-30T14:52:45.189+0000] {processor.py:161} INFO - Started process (PID=2314) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:52:45.191+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:52:45.194+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:52:45.193+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:52:45.206+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:52:45.244+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:52:45.243+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:52:45.274+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:52:45.274+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:52:45.298+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.116 seconds
+[2026-03-30T14:53:17.147+0000] {processor.py:161} INFO - Started process (PID=2367) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:53:17.148+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:53:17.151+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:53:17.151+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:53:17.169+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:53:17.222+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:53:17.222+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:53:17.249+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:53:17.249+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:53:17.279+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.141 seconds
+[2026-03-30T14:53:49.399+0000] {processor.py:161} INFO - Started process (PID=2417) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:53:49.402+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:53:49.406+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:53:49.405+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:53:49.440+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:53:49.477+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:53:49.476+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:53:49.501+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:53:49.501+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:53:49.523+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.137 seconds
+[2026-03-30T14:54:21.316+0000] {processor.py:161} INFO - Started process (PID=2467) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:54:21.317+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:54:21.319+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:54:21.318+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:54:21.328+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:54:21.365+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:54:21.365+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:54:21.388+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:54:21.388+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:54:21.407+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.096 seconds
+[2026-03-30T14:54:54.306+0000] {processor.py:161} INFO - Started process (PID=2517) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:54:54.308+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:54:54.310+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:54:54.310+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:54:54.321+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:54:54.350+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:54:54.350+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:54:54.372+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:54:54.372+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:54:54.408+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.108 seconds
+[2026-03-30T14:55:26.308+0000] {processor.py:161} INFO - Started process (PID=2567) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:55:26.309+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:55:26.312+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:55:26.312+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:55:26.324+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:55:26.370+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:55:26.370+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:55:26.394+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:55:26.394+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:55:26.417+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.117 seconds
+[2026-03-30T14:55:58.434+0000] {processor.py:161} INFO - Started process (PID=2618) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:55:58.435+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:55:58.437+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:55:58.437+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:55:58.448+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:55:58.479+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:55:58.479+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:55:58.511+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:55:58.511+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:55:58.530+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.102 seconds
+[2026-03-30T14:56:30.461+0000] {processor.py:161} INFO - Started process (PID=2667) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:56:30.463+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:56:30.466+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:56:30.466+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:56:30.480+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:56:30.519+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:56:30.518+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:56:30.541+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:56:30.541+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:56:30.562+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.109 seconds
+[2026-03-30T14:57:02.452+0000] {processor.py:161} INFO - Started process (PID=2719) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:57:02.454+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:57:02.457+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:57:02.457+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:57:02.468+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:57:02.508+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:57:02.508+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:57:02.531+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:57:02.531+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:57:02.549+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.104 seconds
+[2026-03-30T14:57:35.437+0000] {processor.py:161} INFO - Started process (PID=2769) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:57:35.438+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:57:35.440+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:57:35.439+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:57:35.450+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:57:35.483+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:57:35.483+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:57:35.507+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:57:35.507+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:57:35.527+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.096 seconds
+[2026-03-30T14:58:07.450+0000] {processor.py:161} INFO - Started process (PID=2817) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:58:07.451+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:58:07.453+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:58:07.453+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:58:07.464+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:58:07.501+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:58:07.501+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:58:07.527+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:58:07.526+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:58:07.549+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.105 seconds
+[2026-03-30T14:58:39.633+0000] {processor.py:161} INFO - Started process (PID=2869) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:58:39.634+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:58:39.635+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:58:39.635+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:58:39.646+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:58:39.678+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:58:39.677+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:58:39.702+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:58:39.702+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:58:39.720+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.093 seconds
+[2026-03-30T14:59:11.621+0000] {processor.py:161} INFO - Started process (PID=2917) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:59:11.623+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:59:11.624+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:59:11.624+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:59:11.635+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:59:11.671+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:59:11.671+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:59:11.694+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:59:11.694+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:59:11.717+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.102 seconds
+[2026-03-30T14:59:43.827+0000] {processor.py:161} INFO - Started process (PID=2967) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:59:43.828+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T14:59:43.830+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:59:43.830+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:59:43.841+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T14:59:43.872+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:59:43.872+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T14:59:43.897+0000] {logging_mixin.py:188} INFO - [2026-03-30T14:59:43.897+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T14:59:43.916+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.095 seconds
+[2026-03-30T15:00:16.863+0000] {processor.py:161} INFO - Started process (PID=3017) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:00:16.864+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:00:16.866+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:00:16.865+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:00:16.877+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:00:16.915+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:00:16.915+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:00:16.941+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:00:16.941+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:00:16.966+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.113 seconds
+[2026-03-30T15:00:48.961+0000] {processor.py:161} INFO - Started process (PID=3069) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:00:48.962+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:00:48.964+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:00:48.963+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:00:48.974+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:00:49.007+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:00:49.007+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:00:49.032+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:00:49.032+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:00:49.052+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.098 seconds
+[2026-03-30T15:01:21.046+0000] {processor.py:161} INFO - Started process (PID=3119) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:01:21.047+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:01:21.049+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:01:21.048+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:01:21.059+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:01:21.088+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:01:21.088+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:01:21.111+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:01:21.111+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:01:21.129+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.088 seconds
+[2026-03-30T15:01:53.168+0000] {processor.py:161} INFO - Started process (PID=3167) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:01:53.169+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:01:53.171+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:01:53.171+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:01:53.181+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:01:53.213+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:01:53.213+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:01:53.236+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:01:53.236+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:01:53.257+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.094 seconds
+[2026-03-30T15:02:25.468+0000] {processor.py:161} INFO - Started process (PID=3222) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:02:25.470+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:02:25.471+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:02:25.471+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:02:25.483+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:02:25.517+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:02:25.517+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:02:25.540+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:02:25.539+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:02:25.556+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.095 seconds
+[2026-03-30T15:02:57.574+0000] {processor.py:161} INFO - Started process (PID=3272) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:02:57.575+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:02:57.577+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:02:57.576+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:02:57.587+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:02:57.626+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:02:57.625+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:02:57.649+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:02:57.649+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:02:57.670+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.102 seconds
+[2026-03-30T15:03:29.701+0000] {processor.py:161} INFO - Started process (PID=3322) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:03:29.702+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:03:29.704+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:03:29.704+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:03:29.717+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:03:29.759+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:03:29.759+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:03:29.786+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:03:29.786+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:03:29.808+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.115 seconds
+[2026-03-30T15:04:01.923+0000] {processor.py:161} INFO - Started process (PID=3372) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:04:01.924+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:04:01.926+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:04:01.926+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:04:01.942+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:04:01.985+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:04:01.984+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:04:02.011+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:04:02.010+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:04:02.030+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.115 seconds
+[2026-03-30T15:04:34.127+0000] {processor.py:161} INFO - Started process (PID=3422) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:04:34.128+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:04:34.130+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:04:34.130+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:04:34.142+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:04:34.178+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:04:34.177+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:04:34.203+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:04:34.203+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:04:34.227+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.106 seconds
+[2026-03-30T15:05:06.244+0000] {processor.py:161} INFO - Started process (PID=3474) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:05:06.245+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:05:06.247+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:05:06.246+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:05:06.258+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:05:06.289+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:05:06.289+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:05:06.314+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:05:06.314+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:05:06.335+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.097 seconds
+[2026-03-30T15:05:39.502+0000] {processor.py:161} INFO - Started process (PID=3524) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:05:39.503+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:05:39.506+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:05:39.505+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:05:39.519+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:05:39.555+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:05:39.555+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:05:39.586+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:05:39.586+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:05:39.612+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.117 seconds
+[2026-03-30T15:06:11.793+0000] {processor.py:161} INFO - Started process (PID=3584) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:06:11.794+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:06:11.796+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:06:11.796+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:06:11.807+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:06:11.843+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:06:11.842+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:06:11.870+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:06:11.870+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:06:11.891+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.103 seconds
+[2026-03-30T15:06:43.832+0000] {processor.py:161} INFO - Started process (PID=3634) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:06:43.834+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:06:43.836+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:06:43.835+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:06:43.847+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:06:43.879+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:06:43.879+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:06:43.905+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:06:43.904+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:06:43.928+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.101 seconds
+[2026-03-30T15:07:16.229+0000] {processor.py:161} INFO - Started process (PID=3682) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:07:16.230+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:07:16.233+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:07:16.232+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:07:16.244+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:07:16.276+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:07:16.276+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:07:16.301+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:07:16.301+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:07:16.320+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.098 seconds
+[2026-03-30T15:07:48.312+0000] {processor.py:161} INFO - Started process (PID=3733) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:07:48.313+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:07:48.315+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:07:48.314+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:07:48.325+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:07:48.357+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:07:48.357+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:07:48.381+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:07:48.381+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:07:48.409+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.105 seconds
+[2026-03-30T15:08:20.453+0000] {processor.py:161} INFO - Started process (PID=3784) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:08:20.454+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:08:20.455+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:08:20.455+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:08:20.466+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:08:20.497+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:08:20.497+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:08:20.524+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:08:20.524+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:08:20.550+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.103 seconds
+[2026-03-30T15:08:53.493+0000] {processor.py:161} INFO - Started process (PID=3834) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:08:53.494+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:08:53.497+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:08:53.496+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:08:53.510+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:08:53.544+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:08:53.544+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:08:53.570+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:08:53.570+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:08:53.595+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.111 seconds
+[2026-03-30T15:09:25.628+0000] {processor.py:161} INFO - Started process (PID=3884) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:09:25.629+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:09:25.632+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:09:25.631+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:09:25.648+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:09:25.697+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:09:25.697+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:09:25.733+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:09:25.733+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:09:25.758+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.142 seconds
+[2026-03-30T15:09:57.902+0000] {processor.py:161} INFO - Started process (PID=3934) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:09:57.904+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:09:57.907+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:09:57.907+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:09:57.924+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:09:57.965+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:09:57.965+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:09:57.996+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:09:57.996+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:09:58.024+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.133 seconds
+[2026-03-30T15:10:30.033+0000] {processor.py:161} INFO - Started process (PID=3984) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:10:30.034+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:10:30.036+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:10:30.035+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:10:30.049+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:10:30.091+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:10:30.091+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:10:30.122+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:10:30.121+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:10:30.142+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.119 seconds
+[2026-03-30T15:11:02.346+0000] {processor.py:161} INFO - Started process (PID=4036) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:11:02.347+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:11:02.349+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:11:02.349+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:11:02.362+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:11:02.398+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:11:02.398+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:11:02.425+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:11:02.425+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:11:02.444+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.104 seconds
+[2026-03-30T15:11:33.030+0000] {processor.py:161} INFO - Started process (PID=4087) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:11:33.031+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:11:33.033+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:11:33.032+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:11:33.047+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:11:33.088+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:11:33.087+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:11:33.114+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:11:33.114+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:11:33.136+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.113 seconds
+[2026-03-30T15:12:03.379+0000] {processor.py:161} INFO - Started process (PID=4137) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:12:03.380+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:12:03.382+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:12:03.382+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:12:03.396+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:12:03.429+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:12:03.428+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:12:03.453+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:12:03.453+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:12:03.480+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.108 seconds
+[2026-03-30T15:12:34.337+0000] {processor.py:161} INFO - Started process (PID=4187) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:12:34.338+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:12:34.340+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:12:34.339+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:12:34.353+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:12:34.389+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:12:34.389+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:12:34.415+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:12:34.414+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:12:34.435+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.103 seconds
+[2026-03-30T15:13:05.346+0000] {processor.py:161} INFO - Started process (PID=4237) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:13:05.350+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:13:05.355+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:13:05.354+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:13:05.400+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:13:05.467+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:13:05.467+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:13:05.494+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:13:05.494+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:13:05.514+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.195 seconds
+[2026-03-30T15:13:35.590+0000] {processor.py:161} INFO - Started process (PID=4289) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:13:35.591+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:13:35.593+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:13:35.592+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:13:35.604+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:13:35.642+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:13:35.642+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:13:35.670+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:13:35.670+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:13:35.692+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.109 seconds
+[2026-03-30T15:14:06.625+0000] {processor.py:161} INFO - Started process (PID=4339) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:14:06.628+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:14:06.632+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:14:06.631+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:14:06.645+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:14:06.692+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:14:06.692+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:14:06.725+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:14:06.724+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:14:06.752+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.140 seconds
+[2026-03-30T15:14:37.689+0000] {processor.py:161} INFO - Started process (PID=4389) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:14:37.691+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:14:37.693+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:14:37.693+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:14:37.706+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:14:37.742+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:14:37.742+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:14:37.770+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:14:37.770+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:14:37.799+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.119 seconds
+[2026-03-30T15:15:07.902+0000] {processor.py:161} INFO - Started process (PID=4439) to work on /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:15:07.905+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/1a-hello_world.py for tasks to queue
+[2026-03-30T15:15:07.908+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:15:07.907+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:15:07.921+0000] {processor.py:840} INFO - DAG(s) '1a-hello_world' retrieved from /opt/airflow/dags/repo/1a-hello_world.py
+[2026-03-30T15:15:07.956+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:15:07.956+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-30T15:15:07.980+0000] {logging_mixin.py:188} INFO - [2026-03-30T15:15:07.980+0000] {dag.py:3947} INFO - Setting next_dagrun for 1a-hello_world to 2026-03-29 00:00:00+00:00, run_after=2026-03-30 00:00:00+00:00
+[2026-03-30T15:15:08.009+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/1a-hello_world.py took 0.122 seconds

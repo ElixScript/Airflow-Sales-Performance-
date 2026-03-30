@@ -1,0 +1,186 @@
+[2026-03-28T05:39:06.657+0000] {processor.py:161} INFO - Started process (PID=191) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:39:06.659+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:39:06.664+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:06.663+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:39:06.702+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:39:06.727+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:06.726+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:39:06.747+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:06.747+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:39:06.778+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.127 seconds
+[2026-03-28T05:39:37.781+0000] {processor.py:161} INFO - Started process (PID=236) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:39:37.782+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:39:37.785+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:37.784+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:39:37.821+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:39:37.984+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:37.983+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:39:37.998+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:37.998+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:39:38.028+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.255 seconds
+[2026-03-28T05:40:08.961+0000] {processor.py:161} INFO - Started process (PID=281) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:40:08.963+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:40:08.965+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:08.965+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:40:08.997+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:40:09.038+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:09.037+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:40:09.073+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:09.073+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:40:09.100+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.145 seconds
+[2026-03-28T05:40:39.333+0000] {processor.py:161} INFO - Started process (PID=326) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:40:39.334+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:40:39.337+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:39.336+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:40:39.368+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:40:39.406+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:39.406+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:40:39.426+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:39.425+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:40:39.459+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.132 seconds
+[2026-03-28T05:41:09.744+0000] {processor.py:161} INFO - Started process (PID=371) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:41:09.746+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:41:09.750+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:09.749+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:41:09.791+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:41:09.845+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:09.844+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:41:09.872+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:09.871+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:41:09.914+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.181 seconds
+[2026-03-28T05:41:40.517+0000] {processor.py:161} INFO - Started process (PID=416) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:41:40.522+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:41:40.530+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:40.529+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:41:40.575+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:41:40.640+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:40.639+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:41:40.674+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:40.673+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:41:40.708+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.202 seconds
+[2026-03-28T05:42:11.001+0000] {processor.py:161} INFO - Started process (PID=461) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:42:11.004+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:42:11.014+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:11.012+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:42:11.065+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:42:11.108+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:11.108+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:42:11.132+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:11.132+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:42:11.169+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.186 seconds
+[2026-03-28T05:42:41.773+0000] {processor.py:161} INFO - Started process (PID=506) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:42:41.775+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:42:41.780+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:41.780+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:42:41.826+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:42:41.998+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:41.998+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:42:42.045+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:42.045+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:42:42.096+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.335 seconds
+[2026-03-28T05:43:12.809+0000] {processor.py:161} INFO - Started process (PID=551) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:43:12.811+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:43:12.814+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:12.813+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:43:12.845+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:43:12.898+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:12.898+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:43:12.919+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:12.919+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:43:12.950+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.151 seconds
+[2026-03-28T05:43:43.543+0000] {processor.py:161} INFO - Started process (PID=596) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:43:43.545+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:43:43.549+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:43.549+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:43:43.591+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:43:43.641+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:43.640+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:43:43.660+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:43.660+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:43:43.694+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.161 seconds
+[2026-03-28T05:44:14.445+0000] {processor.py:161} INFO - Started process (PID=641) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:44:14.447+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:44:14.450+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:44:14.449+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:44:14.479+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:44:14.532+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:44:14.531+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:44:14.560+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:44:14.560+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:44:14.599+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.162 seconds
+[2026-03-28T05:45:25.940+0000] {processor.py:161} INFO - Started process (PID=193) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:45:25.942+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:45:25.946+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:25.945+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:45:25.963+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:45:26.176+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:26.174+0000] {override.py:1858} INFO - Created Permission View: can delete on DAG:2a-sequential-job
+[2026-03-28T05:45:26.199+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:26.198+0000] {override.py:1858} INFO - Created Permission View: can read on DAG:2a-sequential-job
+[2026-03-28T05:45:26.210+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:26.210+0000] {override.py:1858} INFO - Created Permission View: can edit on DAG:2a-sequential-job
+[2026-03-28T05:45:26.211+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:26.211+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:45:26.238+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:26.238+0000] {dag.py:3111} INFO - Creating ORM DAG for 2a-sequential-job
+[2026-03-28T05:45:26.240+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:26.239+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:45:26.275+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.345 seconds
+[2026-03-28T05:45:57.108+0000] {processor.py:161} INFO - Started process (PID=238) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:45:57.109+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:45:57.112+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:57.112+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:45:57.125+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:45:57.171+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:57.170+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:45:57.197+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:57.196+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:45:57.234+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.138 seconds
+[2026-03-28T05:46:27.547+0000] {processor.py:161} INFO - Started process (PID=283) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:46:27.549+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:46:27.553+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:27.552+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:46:27.570+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:46:27.629+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:27.628+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:46:27.653+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:27.653+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:46:27.682+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.146 seconds
+[2026-03-28T05:46:58.700+0000] {processor.py:161} INFO - Started process (PID=328) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:46:58.702+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:46:58.706+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:58.705+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:46:58.728+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:46:58.801+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:58.800+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:46:58.825+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:58.824+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:46:58.863+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.174 seconds
+[2026-03-28T05:47:29.636+0000] {processor.py:161} INFO - Started process (PID=373) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:47:29.639+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:47:29.646+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:47:29.644+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:47:29.666+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:47:29.739+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:47:29.739+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:47:29.763+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:47:29.763+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:47:29.807+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.191 seconds
+[2026-03-28T05:48:00.271+0000] {processor.py:161} INFO - Started process (PID=418) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:48:00.273+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:48:00.277+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:48:00.276+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:48:00.290+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:48:00.366+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:48:00.366+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:48:00.398+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:48:00.397+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:48:00.441+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.188 seconds
+[2026-03-28T05:48:30.761+0000] {processor.py:161} INFO - Started process (PID=463) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:48:30.764+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T05:48:30.768+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:48:30.767+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:48:30.788+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T05:48:30.840+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:48:30.840+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:48:30.862+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:48:30.862+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T05:48:30.890+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.139 seconds
+[2026-03-28T06:09:58.337+0000] {processor.py:161} INFO - Started process (PID=191) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:09:58.339+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T06:09:58.342+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:09:58.342+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:09:58.358+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:09:58.393+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:09:58.391+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:09:58.421+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:09:58.421+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T06:09:58.463+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.135 seconds
+[2026-03-28T06:10:29.509+0000] {processor.py:161} INFO - Started process (PID=236) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:10:29.511+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T06:10:29.514+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:10:29.514+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:10:29.528+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:10:29.661+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:10:29.661+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:10:29.678+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:10:29.678+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T06:10:29.712+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.209 seconds
+[2026-03-28T06:11:00.451+0000] {processor.py:161} INFO - Started process (PID=281) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:11:00.452+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T06:11:00.455+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:00.454+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:11:00.467+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:11:00.516+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:00.515+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:11:00.532+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:00.532+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T06:11:00.560+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.116 seconds
+[2026-03-28T06:11:31.060+0000] {processor.py:161} INFO - Started process (PID=326) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:11:31.061+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T06:11:31.064+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:31.063+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:11:31.077+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:11:31.126+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:31.126+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:11:31.147+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:31.146+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T06:11:31.173+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.120 seconds
+[2026-03-28T06:12:01.897+0000] {processor.py:161} INFO - Started process (PID=373) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:12:01.899+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T06:12:01.901+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:01.901+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:12:01.912+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:12:01.956+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:01.956+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:12:01.973+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:01.973+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T06:12:02.004+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.115 seconds
+[2026-03-28T06:12:32.704+0000] {processor.py:161} INFO - Started process (PID=418) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:12:32.705+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T06:12:32.707+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:32.707+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:12:32.716+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:12:32.753+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:32.752+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:12:32.771+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:32.770+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T06:12:32.790+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.091 seconds
+[2026-03-28T06:13:03.226+0000] {processor.py:161} INFO - Started process (PID=463) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:13:03.228+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T06:13:03.231+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:03.230+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:13:03.247+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:13:03.309+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:03.309+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:13:03.348+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:03.348+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T06:13:03.382+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.164 seconds
+[2026-03-28T06:13:34.032+0000] {processor.py:161} INFO - Started process (PID=507) to work on /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:13:34.033+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/2a-sequential-job.py for tasks to queue
+[2026-03-28T06:13:34.035+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:34.034+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:13:34.044+0000] {processor.py:840} INFO - DAG(s) '2a-sequential-job' retrieved from /opt/airflow/dags/repo/2a-sequential-job.py
+[2026-03-28T06:13:34.082+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:34.081+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:13:34.098+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:34.098+0000] {dag.py:3947} INFO - Setting next_dagrun for 2a-sequential-job to None, run_after=None
+[2026-03-28T06:13:34.128+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/2a-sequential-job.py took 0.102 seconds

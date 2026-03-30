@@ -1,0 +1,186 @@
+[2026-03-28T05:39:06.462+0000] {processor.py:161} INFO - Started process (PID=181) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:39:06.464+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:39:06.467+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:06.467+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:39:06.504+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:39:06.534+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:06.533+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:39:06.553+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:06.553+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:39:06.595+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.139 seconds
+[2026-03-28T05:39:37.456+0000] {processor.py:161} INFO - Started process (PID=228) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:39:37.458+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:39:37.460+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:37.460+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:39:37.490+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:39:37.605+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:37.604+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:39:37.620+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:39:37.619+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:39:37.661+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.211 seconds
+[2026-03-28T05:40:07.793+0000] {processor.py:161} INFO - Started process (PID=271) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:40:07.794+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:40:07.797+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:07.797+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:40:07.840+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:40:07.877+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:07.876+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:40:07.894+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:07.894+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:40:07.921+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.135 seconds
+[2026-03-28T05:40:38.122+0000] {processor.py:161} INFO - Started process (PID=316) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:40:38.123+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:40:38.127+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:38.126+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:40:38.166+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:40:38.210+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:38.209+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:40:38.227+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:40:38.226+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:40:38.253+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.138 seconds
+[2026-03-28T05:41:08.473+0000] {processor.py:161} INFO - Started process (PID=361) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:41:08.474+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:41:08.477+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:08.477+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:41:08.525+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:41:08.566+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:08.565+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:41:08.591+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:08.591+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:41:08.622+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.156 seconds
+[2026-03-28T05:41:39.318+0000] {processor.py:161} INFO - Started process (PID=406) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:41:39.320+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:41:39.323+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:39.323+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:41:39.384+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:41:39.432+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:39.431+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:41:39.460+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:41:39.460+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:41:39.501+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.192 seconds
+[2026-03-28T05:42:09.719+0000] {processor.py:161} INFO - Started process (PID=451) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:42:09.721+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:42:09.725+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:09.724+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:42:09.768+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:42:09.790+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:09.790+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:42:09.806+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:09.806+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:42:09.836+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.123 seconds
+[2026-03-28T05:42:40.489+0000] {processor.py:161} INFO - Started process (PID=496) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:42:40.491+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:42:40.494+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:40.493+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:42:40.539+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:42:40.717+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:40.716+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:42:40.736+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:42:40.735+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:42:40.770+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.289 seconds
+[2026-03-28T05:43:11.665+0000] {processor.py:161} INFO - Started process (PID=543) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:43:11.667+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:43:11.669+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:11.669+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:43:11.692+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:43:11.736+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:11.735+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:43:11.754+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:11.754+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:43:11.780+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.121 seconds
+[2026-03-28T05:43:42.506+0000] {processor.py:161} INFO - Started process (PID=588) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:43:42.507+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:43:42.510+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:42.509+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:43:42.542+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:43:42.585+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:42.584+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:43:42.605+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:43:42.604+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:43:42.638+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.139 seconds
+[2026-03-28T05:44:13.415+0000] {processor.py:161} INFO - Started process (PID=633) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:44:13.418+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:44:13.422+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:44:13.422+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:44:13.480+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:44:13.535+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:44:13.535+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:44:13.558+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:44:13.558+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:44:13.602+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.201 seconds
+[2026-03-28T05:45:25.155+0000] {processor.py:161} INFO - Started process (PID=181) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:45:25.157+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:45:25.160+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:25.159+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:45:25.176+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:45:25.400+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:25.399+0000] {override.py:1858} INFO - Created Permission View: can delete on DAG:3a-email-test
+[2026-03-28T05:45:25.421+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:25.420+0000] {override.py:1858} INFO - Created Permission View: can read on DAG:3a-email-test
+[2026-03-28T05:45:25.434+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:25.433+0000] {override.py:1858} INFO - Created Permission View: can edit on DAG:3a-email-test
+[2026-03-28T05:45:25.435+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:25.435+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:45:25.462+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:25.461+0000] {dag.py:3111} INFO - Creating ORM DAG for 3a-email-test
+[2026-03-28T05:45:25.463+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:25.462+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:45:25.512+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.369 seconds
+[2026-03-28T05:45:55.919+0000] {processor.py:161} INFO - Started process (PID=228) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:45:55.919+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:45:55.922+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:55.921+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:45:55.937+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:45:55.990+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:55.990+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:45:56.019+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:45:56.018+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:45:56.054+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.144 seconds
+[2026-03-28T05:46:26.368+0000] {processor.py:161} INFO - Started process (PID=273) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:46:26.370+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:46:26.372+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:26.372+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:46:26.385+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:46:26.432+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:26.432+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:46:26.452+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:26.452+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:46:26.484+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.125 seconds
+[2026-03-28T05:46:57.516+0000] {processor.py:161} INFO - Started process (PID=318) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:46:57.518+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:46:57.520+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:57.520+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:46:57.537+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:46:57.588+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:57.588+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:46:57.609+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:46:57.608+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:46:57.643+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.137 seconds
+[2026-03-28T05:47:28.405+0000] {processor.py:161} INFO - Started process (PID=363) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:47:28.407+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:47:28.410+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:47:28.410+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:47:28.430+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:47:28.488+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:47:28.487+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:47:28.515+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:47:28.515+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:47:28.554+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.161 seconds
+[2026-03-28T05:47:59.080+0000] {processor.py:161} INFO - Started process (PID=408) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:47:59.082+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:47:59.084+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:47:59.084+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:47:59.098+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:47:59.142+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:47:59.142+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:47:59.161+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:47:59.161+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:47:59.191+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.119 seconds
+[2026-03-28T05:48:29.552+0000] {processor.py:161} INFO - Started process (PID=453) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:48:29.554+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T05:48:29.556+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:48:29.555+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:48:29.568+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T05:48:29.616+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:48:29.616+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T05:48:29.640+0000] {logging_mixin.py:188} INFO - [2026-03-28T05:48:29.640+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T05:48:29.697+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.153 seconds
+[2026-03-28T06:09:58.140+0000] {processor.py:161} INFO - Started process (PID=181) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:09:58.142+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T06:09:58.145+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:09:58.144+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:09:58.164+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:09:58.201+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:09:58.200+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:09:58.235+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:09:58.235+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T06:09:58.280+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.149 seconds
+[2026-03-28T06:10:29.295+0000] {processor.py:161} INFO - Started process (PID=228) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:10:29.297+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T06:10:29.299+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:10:29.298+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:10:29.310+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:10:29.439+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:10:29.439+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:10:29.452+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:10:29.452+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T06:10:29.475+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.189 seconds
+[2026-03-28T06:11:00.296+0000] {processor.py:161} INFO - Started process (PID=273) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:11:00.297+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T06:11:00.299+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:00.299+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:11:00.312+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:11:00.354+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:00.353+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:11:00.370+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:00.370+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T06:11:00.395+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.107 seconds
+[2026-03-28T06:11:30.917+0000] {processor.py:161} INFO - Started process (PID=317) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:11:30.918+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T06:11:30.921+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:30.920+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:11:30.941+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:11:30.979+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:30.979+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:11:30.997+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:11:30.997+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T06:11:31.025+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.115 seconds
+[2026-03-28T06:12:01.494+0000] {processor.py:161} INFO - Started process (PID=363) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:12:01.496+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T06:12:01.498+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:01.498+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:12:01.512+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:12:01.574+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:01.574+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:12:01.603+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:01.602+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T06:12:01.652+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.167 seconds
+[2026-03-28T06:12:32.574+0000] {processor.py:161} INFO - Started process (PID=408) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:12:32.575+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T06:12:32.577+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:32.577+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:12:32.587+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:12:32.631+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:32.631+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:12:32.650+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:12:32.649+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T06:12:32.677+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.110 seconds
+[2026-03-28T06:13:03.097+0000] {processor.py:161} INFO - Started process (PID=453) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:13:03.099+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T06:13:03.101+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:03.101+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:13:03.111+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:13:03.150+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:03.150+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:13:03.169+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:03.169+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T06:13:03.194+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.104 seconds
+[2026-03-28T06:13:33.907+0000] {processor.py:161} INFO - Started process (PID=498) to work on /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:13:33.909+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/repo/3a-email-test.py for tasks to queue
+[2026-03-28T06:13:33.911+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:33.911+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:13:33.921+0000] {processor.py:840} INFO - DAG(s) '3a-email-test' retrieved from /opt/airflow/dags/repo/3a-email-test.py
+[2026-03-28T06:13:33.959+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:33.959+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-28T06:13:33.976+0000] {logging_mixin.py:188} INFO - [2026-03-28T06:13:33.975+0000] {dag.py:3947} INFO - Setting next_dagrun for 3a-email-test to None, run_after=None
+[2026-03-28T06:13:34.001+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/repo/3a-email-test.py took 0.102 seconds
